@@ -1,0 +1,4 @@
+Welcome to the encore-sveltekit-starter wiki!
+
+[Flowbite](https://flowbite.com/)
+[Melt UI](https://melt-ui.com/)
