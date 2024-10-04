@@ -4,3 +4,4 @@ Welcome to the encore-sveltekit-starter wiki!
 [Melt UI](https://melt-ui.com/)
 [Flowbite Svelte](https://flowbite-svelte.com/)
 [Svelte UI](https://svelteui.dev/core/flex)
+[Spaper](https://oli8.github.io/spaper/?ref=madewithsvelte.com#)
